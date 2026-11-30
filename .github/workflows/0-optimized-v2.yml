@@ -44,16 +44,17 @@ on:
         description: "自选主题"
         required: true
         type: choice
-        default: "aurora"
+        default: "zargon"
         options:
           - "liquid"
           - "aurora"
+          - "zargon"
         
       plugin_scripts:
         description: "自选插件脚本，多个用英文逗号分隔；留空则不执行"
         required: false
         type: string
-        default: ""
+        default: "diy-ssrplus.sh"
 
       release:
         description: "发布到 GitHub Release"

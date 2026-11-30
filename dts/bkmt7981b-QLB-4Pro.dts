@@ -48,16 +48,19 @@
 	gpio-leds {
 		compatible = "gpio-leds";
 
-		led_status_red: red {
-			function = LED_FUNCTION_STATUS;
-			color = <LED_COLOR_ID_RED>;
-			gpios = <&pio 8 GPIO_ACTIVE_HIGH>;
+		status_red_led: led-0 {
+			label = "red:status";
+			gpios = <&pio 13 GPIO_ACTIVE_HIGH>;
 		};
 
-		led_status_blue: blue {
-			function = LED_FUNCTION_STATUS;
-			color = <LED_COLOR_ID_BLUE>;
-			gpios = <&pio 13 GPIO_ACTIVE_LOW>;
+		status_green_led: led-1 {
+			label = "green:status";
+			gpios = <&pio 7 GPIO_ACTIVE_HIGH>;
+		};
+
+		status_blue_led: led-2 {
+			label = "blue:status";
+			gpios = <&pio 15 GPIO_ACTIVE_HIGH>;
 		};
 	};
 };
